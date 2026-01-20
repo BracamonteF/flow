@@ -1,0 +1,23 @@
+/* 
+Pie de pagina fijo
+
+Los estilos son definidos en este archivo (al contrario del navbar), en tanto ésta
+es una extensión del formato estándar de Bootstrap.
+
+Para más información, ver https://v4-alpha.getbootstrap.com/examples/sticky-footer/
+*/
+html {
+    position: relative;
+    min-height: 100%;
+}
+body {
+    /* Margin bottom by footer height */
+    position: relative;
+    padding-bottom: 5em;
+    min-height: 100vh;
+}
+.footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
